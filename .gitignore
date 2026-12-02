@@ -1,6 +1,10 @@
 # 运行时自动生成的数据库文件，不需要提交
 todos.db
+repairs.db
 
 # Python 缓存
 __pycache__/
 *.pyc
+
+# 本地辅助脚本，不需要提交
+*.bat
