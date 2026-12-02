@@ -1,0 +1,6 @@
+# 运行时自动生成的数据库文件，不需要提交
+todos.db
+
+# Python 缓存
+__pycache__/
+*.pyc
